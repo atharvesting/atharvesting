@@ -4,7 +4,7 @@
       <strong>Systems & Edge AI Engineer.</strong> Building from first principles.
     </td>
     <td align="right">
-      <a href="https://github.com/atharvesting">GitHub</a> ·
+      <a href="https://arthist.vercel.app">Portfolio</a> ·
       <a href="mailto:arawat3103@icloud.com">Email</a> ·
       <a href="https://linkedin.com/atharv-rawat">LinkedIn</a> ·
       <a href="https://x.com/atharvesting">X</a>
