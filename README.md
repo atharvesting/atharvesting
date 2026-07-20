@@ -20,7 +20,7 @@ I build **low-level systems, memory-optimized architecture, edge AI applications
 - **ISA Winter Training** · Certified in Remote Sensing & Geographic Information Systems (RS/GIS)
 - **9.89 CGPA (Perfect 10.0 Sem 2)** · B.Sc. AI and DS
 
-Currently building [Spalten (parallelized Linalg library)](https://github.com/atharvesting/spalten-linalg-library) and [NNFS-Extreme (C++ MNIST Neural Network)](https://github.com/atharvesting/nnfs-extreme).
+Currently building [NNFS-Extreme (C++ Neural Network)](https://github.com/atharvesting/nnfs-extreme) and [Spalten (parallelized Linalg library)](https://github.com/atharvesting/spalten-linalg-library).
 <br/>
 <p>
   <strong>Tech Stack - </strong>
