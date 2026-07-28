@@ -18,7 +18,7 @@ I build **low-level systems, memory-optimized architecture, edge AI applications
 - **Terminal Arcade Engine** · Real-time C++20 engine with custom manual screen buffers, a `std::chrono` delta-time loop, and composition-first callbacks
 - **House of Innovation Hackathon** · 2nd Prize Winner
 - **ISA Winter Training** · Certified in Remote Sensing & Geographic Information Systems (RS/GIS)
-- **9.89 CGPA (Perfect 10.0 Sem 2)** · B.Sc. AI and DS
+- **9.89 CGPA (10.0 GPA Sem 2)** · B.Sc. AI and DS
 
 Currently building [NNFS-Extreme (C++ Neural Network)](https://github.com/atharvesting/nnfs-extreme) and [Spalten (parallelized Linalg library)](https://github.com/atharvesting/spalten-linalg-library).
 <br/>
