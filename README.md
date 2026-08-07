@@ -16,7 +16,7 @@ I build **low-level systems, memory-optimized architecture, edge AI applications
 
 - **Markov N-Gram Text Predictor** · C++ arena-backed Trie with dictionary ID encoding· Probabilistic next-word prediction via inverse transform sampling
 - **Terminal Arcade Engine** · Real-time C++20 engine with custom manual screen buffers, a `std::chrono` delta-time loop, and composition-first callbacks
-- **House of Innovation Hackathon** · 2nd Prize Winner
+- **GDG House of Innovation Hackathon** · 2nd Prize Winner
 - **ISA Winter Training** · Certified in Remote Sensing & Geographic Information Systems (RS/GIS)
 - **9.89 CGPA (10.0 GPA Sem 2)** · B.Sc. AI and DS
 
