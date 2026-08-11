@@ -32,12 +32,10 @@ Currently building [NNFS-Extreme (C++ Neural Network)](https://github.com/atharv
   <img alt="Python" src="https://img.shields.io/badge/Python-161B22?style=flat&logo=python&logoColor=3776AB" />
   <img alt="Linux" src="https://img.shields.io/badge/Linux-161B22?style=flat&logo=linux&logoColor=FCC624" />
   <img alt="Git" src="https://img.shields.io/badge/Git-161B22?style=flat&logo=git&logoColor=F05032" />
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-161B22?style=flat&logo=github&logoColor=FFFFFF" />
   <img alt="ESP32" src="https://img.shields.io/badge/ESP32-161B22?style=flat&logo=espressif&logoColor=E7352C" />
-  <img alt="Edge AI" src="https://img.shields.io/badge/Edge%20AI-161B22?style=flat" />
-  <img alt="Neural Networks" src="https://img.shields.io/badge/Neural%20Networks-161B22?style=flat" />
-  <img alt="Linear Algebra" src="https://img.shields.io/badge/Linear%20Algebra-161B22?style=flat" />
-  <img alt="Algorithms" src="https://img.shields.io/badge/Algorithms-161B22?style=flat" />
-  <img alt="Data Structures" src="https://img.shields.io/badge/Data%20Structures-161B22?style=flat" />
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-161B22?style=flat&logo=sqlite&logoColor=003B57" />
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-161B22?style=flat&logo=vercel&logoColor=FFFFFF" />
 </p>
 
 > README template stolen from [Ashutoshx7](https://github.com/Ashutoshx7) :)
