@@ -1,7 +1,7 @@
 <table width="100%">
   <tr>
     <td align="left">
-      <strong>Systems & Edge AI Engineer.</strong> Building from first principles.
+      <strong>Systems & AI Engineer.</strong> Building from first principles.
     </td>
     <td align="right">
       <a href="https://arthist.vercel.app">Portfolio</a> ·
@@ -12,15 +12,16 @@
   </tr>
 </table>
 
-I build **low-level systems, memory-optimized architecture, edge AI applications, and foundational mathematical runtimes.**
+I build **performance-oriented systems, foundational mathematical runtimes, and AI applications, with a focus on first-principles engineering and resource-efficient architecture.**
 
-- **Markov N-Gram Text Predictor** · C++ arena-backed Trie with dictionary ID encoding· Probabilistic next-word prediction via inverse transform sampling
-- **Terminal Arcade Engine** · Real-time C++20 engine with custom manual screen buffers, a `std::chrono` delta-time loop, and composition-first callbacks
+- **[NNFS-Extreme](https://github.com/atharvesting/nnfs-extreme)** · C++ neural network built from scratch, achieving 98.3% MNIST accuracy; multithreaded backpropagation with a 56% reduction in training time
+- **[Spalten](https://github.com/atharvesting/spalten)** · Zero-dependency C++ linear algebra library featuring parallel algorithms, SIMD-friendly memory layouts, and block-tiled matrix multiplication
+- **Markov N-Gram Text Predictor** · C++ arena-backed Trie with dictionary ID encoding and probabilistic next-word prediction via inverse transform sampling
+- **SIH 2026 (DRDO PS 26052)** · Led team MAASSK; team shortlisted among the institute's top 10 for an GTCRN-powered noise-suppression headset solution
 - **GDG House of Innovation Hackathon** · 2nd Prize Winner
-- **ISA Winter Training** · Certified in Remote Sensing & Geographic Information Systems (RS/GIS)
-- **9.89 CGPA (10.0 GPA Sem 2)** · BS AI and DS
+- **9.89 CGPA**
 
-Currently building [NNFS-Extreme (C++ Neural Network)](https://github.com/atharvesting/nnfs-extreme) and [Spalten (parallelized Linalg library)](https://github.com/atharvesting/spalten-linalg-library).
+Currently building [Brogent](https://github.com/atharvesting/brogent), a framework-free AI agent exploring tool orchestration, execution control, and model-harness design.
 <br/>
 <p>
   <strong>Tech Stack - </strong>
