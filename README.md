@@ -39,4 +39,8 @@ Currently building [Brogent](https://github.com/atharvesting/brogent), a framewo
   <img alt="Vercel" src="https://img.shields.io/badge/Vercel-161B22?style=flat&logo=vercel&logoColor=FFFFFF" />
 </p>
 
+<p align="center">
+  <img src="https://count.getloli.com/@atharvesting?name=atharvesting&theme=minecraft" alt="Profile views" />
+</p>
+
 > README template stolen from [Ashutoshx7](https://github.com/Ashutoshx7) :)
