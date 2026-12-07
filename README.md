@@ -40,7 +40,7 @@ Currently building [Brogent](https://github.com/atharvesting/brogent), a framewo
 </p>
 
 <p align="center">
-  <img src="https://count.getloli.com/@atharvesting?name=atharvesting&theme=minecraft&scale=0.5&offset=420" alt="Profile views" />
+  <img src="https://count.getloli.com/@atharvesting?name=atharvesting&theme=minecraft&padding=1&offset=0&scale=1" alt="Profile views" />
 </p>
 
 > README template stolen from [Ashutoshx7](https://github.com/Ashutoshx7) :)
